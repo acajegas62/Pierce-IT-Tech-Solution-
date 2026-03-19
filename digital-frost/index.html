@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Pierce IT Tech Solution - Digital driving force for your business."
+    />
+    <title>Pierce IT Tech Solution</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <header class="site-nav-wrap">
+        <svg class="glass-filter-defs" aria-hidden="true" focusable="false">
+          <defs>
+            <filter id="nav-glass-filter" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.012 0.022" numOctaves="1" seed="2" result="noise" />
+              <feGaussianBlur in="noise" stdDeviation="0.4" result="softNoise" />
+              <feDisplacementMap in="SourceGraphic" in2="softNoise" scale="14" xChannelSelector="R" yChannelSelector="G" />
+            </filter>
+          </defs>
+        </svg>
+
+        <nav class="site-nav glass-surface glass-surface--fallback" aria-label="Primary navigation">
+          <a class="nav-brand" href="#">
+            <img src="./assets/Pierce Logo.png" alt="Pierce logo" class="nav-logo" />
+          </a>
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="nav-links"
+          >
+            Menu
+          </button>
+          <div class="nav-links" id="nav-links">
+            <a href="#">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#blog">Blog</a>
+            <a href="mailto:hello@pierceit.com">Contact</a>
+          </div>
+        </nav>
+      </header>
+
+      <section class="landing-shell landing-frame">
+        <div class="orbital orbital-a" aria-hidden="true"></div>
+        <div class="orbital orbital-b" aria-hidden="true"></div>
+        <div class="orbital orbital-c" aria-hidden="true"></div>
+        <div class="spotlight" aria-hidden="true"></div>
+
+        <div class="hero-core">
+          <div class="hero-logo hero-logo-center hero-logo-metal" role="img" aria-label="Pierce logo"></div>
+        </div>
+
+        <footer class="bottom-bar">
+          <p>All rights reserved</p>
+          <p>&copy; <span id="year"></span> Pierce IT Tech Solution</p>
+        </footer>
+      </section>
+
+      <section class="content-section about-section" id="about">
+        <div class="content-wrap">
+          <p class="section-label">About Us</p>
+          <h2>We engineer clarity inside complex digital systems.</h2>
+          <p>
+            Pierce IT Tech Solution helps businesses move from fragmented tools and
+            slow operations to connected, high-performance technology. We combine
+            AI engineering, modern web architecture, and practical IT strategy to
+            deliver outcomes that are measurable and durable.
+          </p>
+          <p>
+            Our approach is simple: diagnose the bottleneck, design the right
+            system, and ship with speed. Every solution is tailored to your
+            business model, team capacity, and growth goals.
+          </p>
+        </div>
+      </section>
+
+      <section class="content-section services-section" id="services">
+        <div class="content-wrap">
+          <p class="section-label">Services</p>
+          <h2>Focused capabilities for modern business demands.</h2>
+
+          <div class="service-grid">
+            <article class="service-card">
+              <h3>AI Engineering</h3>
+              <p>
+                Intelligent automation, model integration, and AI-driven workflows
+                that reduce operational load and improve decision speed.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <h3>Modern Web Development</h3>
+              <p>
+                Fast, scalable websites and web apps built with clean architecture,
+                strong UX, and maintainable systems.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <h3>Custom IT Solutions</h3>
+              <p>
+                End-to-end IT design and integration across infrastructure,
+                security, operations, and platform modernization.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
