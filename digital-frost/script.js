@@ -1,10 +1,16 @@
 const yearNode = document.getElementById("year");
+const footerYearNode = document.getElementById("footer-year");
 const navToggle = document.querySelector(".nav-toggle");
 const navLinks = document.getElementById("nav-links");
 const siteNav = document.querySelector(".site-nav");
+const siteFooter = document.querySelector(".site-footer");
 
 if (yearNode) {
   yearNode.textContent = String(new Date().getFullYear());
+}
+
+if (footerYearNode) {
+  footerYearNode.textContent = String(new Date().getFullYear());
 }
 
 if (navToggle && navLinks) {
@@ -43,4 +49,9 @@ if (siteNav) {
   const useSvg = supportsNavSvgFilter();
   siteNav.classList.toggle("glass-surface--svg", useSvg);
   siteNav.classList.toggle("glass-surface--fallback", !useSvg);
+
+  if (siteFooter) {
+    siteFooter.classList.toggle("glass-surface--svg", useSvg);
+    siteFooter.classList.toggle("glass-surface--fallback", !useSvg);
+  }
 }

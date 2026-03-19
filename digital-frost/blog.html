@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Pierce IT Tech Solution Blog - Coming soon." />
+    <title>Blog | Pierce IT Tech Solution</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <header class="site-nav-wrap">
+        <svg class="glass-filter-defs" aria-hidden="true" focusable="false">
+          <defs>
+            <filter id="nav-glass-filter" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.012 0.022" numOctaves="1" seed="2" result="noise" />
+              <feGaussianBlur in="noise" stdDeviation="0.4" result="softNoise" />
+              <feDisplacementMap in="SourceGraphic" in2="softNoise" scale="14" xChannelSelector="R" yChannelSelector="G" />
+            </filter>
+          </defs>
+        </svg>
+
+        <nav class="site-nav glass-surface glass-surface--fallback" aria-label="Primary navigation">
+          <a class="nav-brand" href="./index.html">
+            <img src="./assets/Pierce Logo.png" alt="Pierce logo" class="nav-logo" />
+          </a>
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="nav-links"
+          >
+            Menu
+          </button>
+          <div class="nav-links" id="nav-links">
+            <a href="./index.html">Home</a>
+            <a href="./index.html#about">About</a>
+            <a href="./index.html#services">Services</a>
+            <a href="./blog.html">Blog</a>
+            <a href="mailto:hello@pierceit.com">Contact</a>
+          </div>
+        </nav>
+      </header>
+
+      <section class="landing-shell landing-frame blog-frame">
+        <div class="hero-core blog-core">
+          <p class="section-label">Blog</p>
+          <h1 class="blog-title">COMING SOON</h1>
+          <p class="blog-subtitle">
+            We are crafting case studies, engineering deep dives, and product stories for Pierce IT Tech Solution.
+          </p>
+        </div>
+
+        <footer class="bottom-bar">
+          <p>All rights reserved</p>
+          <p>&copy; <span id="year"></span> Pierce IT Tech Solution</p>
+        </footer>
+      </section>
+
+      <footer class="site-footer-wrap">
+        <div class="site-footer glass-surface glass-surface--fallback">
+          <div class="footer-brand">
+            <img src="./assets/Pierce Logo.png" alt="Pierce logo" class="footer-logo" />
+          </div>
+
+          <div class="footer-columns">
+            <div class="footer-col">
+              <h3>Home</h3>
+              <a href="./index.html">What do we do?</a>
+              <a href="./index.html#services">Our Services</a>
+              <a href="./index.html">Our Onboarding</a>
+              <a href="./index.html">Pierce's Partner</a>
+            </div>
+
+            <div class="footer-col">
+              <h3>About</h3>
+              <a href="./index.html#about">What is Pierce?</a>
+              <a href="./index.html">How Pierce Was Born</a>
+              <a href="./index.html">Our Team</a>
+              <a href="./index.html">What Makes Us Different</a>
+            </div>
+
+            <div class="footer-col">
+              <h3>Our Projects</h3>
+              <a href="./index.html">Glimpse to our Projects</a>
+              <a href="./index.html">Our Portfolio</a>
+              <a href="./index.html">Pierce X Partners</a>
+            </div>
+          </div>
+
+          <div class="footer-bottom-row">
+            <a class="footer-message-btn" href="mailto:hello@pierceit.com">Send Us Message</a>
+            <div class="footer-socials" aria-label="Social media links">
+              <a href="#" aria-label="TikTok">
+                <span class="sr-only">TikTok</span>
+                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M18 7.5c-.9-.5-1.6-1.2-2.1-2.1-.3-.6-.5-1.2-.6-1.8h-3.1v11.3c0 1.1-.9 2-2.1 2-1.1 0-2.1-.9-2.1-2s.9-2 2.1-2c.3 0 .6.1.9.2V9.7c-.3 0-.6-.1-.9-.1-2.9 0-5.2 2.2-5.2 5 0 2.8 2.3 5 5.2 5s5.2-2.2 5.2-5V8.9c.7.7 1.6 1.2 2.6 1.4V7.5H18z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </a>
+              <a href="#" aria-label="X">
+                <span class="sr-only">X</span>
+                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M5 4h3l3.1 4.3L14.8 4H19l-6 7.2L19 20h-3l-3.3-4.5L9.2 20H5l6.1-7.1L5 4z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </a>
+              <a href="#" aria-label="Facebook">
+                <span class="sr-only">Facebook</span>
+                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M13 20v-6h2.3l.4-3H13V8.3C13 7.6 13.2 7 14.2 7H16V4.3C15.7 4.2 14.8 4 13.8 4 11.6 4 10 5.4 10 8v3H7.5v3H10v6h3z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </a>
+              <a href="#" aria-label="Instagram">
+                <span class="sr-only">Instagram</span>
+                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M8.5 4h7c1.9 0 3.5 1.6 3.5 3.5v7c0 1.9-1.6 3.5-3.5 3.5h-7C6.6 18 5 16.4 5 14.5v-7C5 5.6 6.6 4 8.5 4zm0 2C7.7 6 7 6.7 7 7.5v7C7 15.3 7.7 16 8.5 16h7c.8 0 1.5-.7 1.5-1.5v-7C17 6.7 16.3 6 15.5 6h-7zM12 9a3 3 0 110 6 3 3 0 010-6zm0 2a1 1 0 100 2 1 1 0 000-2zm4-3.5a.75.75 0 11-1.5 0 .75.75 0 011.5 0z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </a>
+              <a href="#" aria-label="LinkedIn">
+                <span class="sr-only">LinkedIn</span>
+                <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M6.2 5.2A1.7 1.7 0 116.2 8 1.7 1.7 0 016.2 5.2zM5 9h2.4v10H5V9zm4.6 0H12v1.4h.1C12.5 9.7 13.4 9 14.8 9c2.5 0 3.2 1.6 3.2 3.8V19h-2.4v-5.1c0-1.2-.1-2.6-1.6-2.6-1.6 0-1.9 1.3-1.9 2.5V19H9.6V9z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <p class="footer-copyright">&copy; <span id="footer-year"></span> Pierce IT Tech Solution</p>
+        </div>
+      </footer>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
