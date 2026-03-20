@@ -473,6 +473,226 @@ body {
   background: #080808;
 }
 
+/* Onboarding — navy brand + particle layers */
+.onboarding-section {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 85% 55% at 50% 35%, rgba(30, 56, 98, 0.55) 0%, transparent 55%),
+    radial-gradient(ellipse 90% 70% at 50% 40%, #0f1c33 0%, #060b14 45%, #020408 100%);
+  border-top: 1px solid rgba(80, 120, 180, 0.12);
+}
+
+.onboarding-section-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.particle-layer {
+  position: absolute;
+  inset: 0;
+}
+
+.particle-layer--1 {
+  background-image: radial-gradient(circle, rgba(120, 160, 220, 0.12) 1px, transparent 1px);
+  background-size: 48px 48px;
+  opacity: 0.45;
+  animation: particleDrift1 28s linear infinite;
+}
+
+.particle-layer--2 {
+  background-image: radial-gradient(circle, rgba(180, 200, 235, 0.08) 1px, transparent 1px);
+  background-size: 72px 72px;
+  opacity: 0.35;
+  animation: particleDrift2 40s linear infinite;
+}
+
+@keyframes particleDrift1 {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(-48px, -24px);
+  }
+}
+
+@keyframes particleDrift2 {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(36px, 36px);
+  }
+}
+
+.onboarding-inner {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+/* Beat .content-wrap h2 / .content-wrap > p so onboarding stays compact */
+.onboarding-inner.content-wrap h2.onboarding-title {
+  margin: 0;
+  font-size: clamp(1.5rem, 3.2vw, 2.05rem);
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  max-width: none;
+}
+
+.onboarding-inner.content-wrap > p.onboarding-subtitle {
+  margin: 0.85rem auto 0;
+  max-width: 42rem;
+  color: #9eb0c9;
+  font-size: clamp(0.9rem, 1.7vw, 1.02rem);
+  line-height: 1.65;
+}
+
+.onboarding-grid {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.85rem;
+  text-align: left;
+  align-items: stretch;
+}
+
+.onboarding-card {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(165deg, rgba(22, 42, 72, 0.55) 0%, rgba(8, 18, 38, 0.82) 100%);
+  border: 1px solid rgba(120, 160, 220, 0.22);
+  border-radius: 16px;
+  padding: 0;
+  min-height: clamp(11.5rem, 28vw, 14rem);
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+  backdrop-filter: blur(14px) saturate(1.2);
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.06),
+    0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+.onboarding-card:hover {
+  border-color: rgba(180, 210, 255, 0.38);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.1),
+    0 16px 48px rgba(0, 0, 0, 0.42);
+  transform: translateY(-2px);
+}
+
+/* Per-card particle stack: layers 1–2 (CSS) + layer 3 (white canvas, disperses on hover) */
+.onboarding-card-fx {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.onboarding-card-layer {
+  position: absolute;
+  inset: 0;
+}
+
+.onboarding-card-layer--1 {
+  background-image: radial-gradient(circle, rgba(130, 170, 230, 0.14) 1px, transparent 1px);
+  background-size: 20px 20px;
+  opacity: 0.5;
+}
+
+.onboarding-card-layer--2 {
+  background-image: radial-gradient(circle, rgba(200, 220, 255, 0.09) 1px, transparent 1px);
+  background-size: 32px 32px;
+  opacity: 0.4;
+}
+
+.onboarding-card-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  opacity: 0.94;
+  pointer-events: none;
+}
+
+.onboarding-card-body {
+  position: relative;
+  z-index: 1;
+  padding: 1.05rem 0.95rem 1.15rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex: 1;
+  min-height: inherit;
+  gap: 0;
+}
+
+.onboarding-card-copy {
+  margin-top: auto;
+  padding-top: 0.75rem;
+}
+
+.onboarding-card-icon {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  max-width: 22px;
+  max-height: 22px;
+  color: #ffffff;
+  line-height: 0;
+}
+
+.onboarding-card-icon svg {
+  width: 22px !important;
+  height: 22px !important;
+  max-width: 22px !important;
+  max-height: 22px !important;
+  display: block;
+  vertical-align: top;
+}
+
+.onboarding-card-copy h3 {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.28;
+}
+
+.onboarding-card-copy p {
+  margin: 0.35rem 0 0;
+  font-size: 0.78rem;
+  color: #9eb0c9;
+  line-height: 1.45;
+}
+
+@media (max-width: 1100px) {
+  .onboarding-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .onboarding-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .onboarding-card {
+    min-height: auto;
+  }
+
+  .onboarding-card-body {
+    min-height: 10rem;
+  }
+}
+
 .blog-frame {
   align-items: center;
 }
